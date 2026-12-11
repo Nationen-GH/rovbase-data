@@ -150,3 +150,4 @@
 {"date": "2026-12-09", "fetched_utc": "2026-12-09T21:01:06+00:00", "version": "1.444", "rows": 91582, "sha256": "eb1b99a7c7fc87c404c43c19c3826fde163c8271c3f926aecf1e5b25243644ce"}
 {"date": "2026-12-10", "fetched_utc": "2026-12-10T10:14:21+00:00", "version": "1.444", "rows": 91582, "sha256": "eb1b99a7c7fc87c404c43c19c3826fde163c8271c3f926aecf1e5b25243644ce"}
 {"date": "2026-12-10", "fetched_utc": "2026-12-10T16:26:00+00:00", "version": "1.445", "rows": 91582, "sha256": "eb1b99a7c7fc87c404c43c19c3826fde163c8271c3f926aecf1e5b25243644ce"}
+{"date": "2026-12-11", "fetched_utc": "2026-12-11T16:55:56+00:00", "version": "1.446", "rows": 91582, "sha256": "eb1b99a7c7fc87c404c43c19c3826fde163c8271c3f926aecf1e5b25243644ce"}
